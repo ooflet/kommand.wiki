@@ -1,0 +1,2 @@
+# Konsole Documentation
+### Syntax
