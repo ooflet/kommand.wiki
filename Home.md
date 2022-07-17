@@ -1,2 +1,2 @@
-# Konsole Documentation
-We are moving to [ooflet.github.io](http://ooflet.github.io/docs)
+# Kommand Documentation
+View documentation at [ooflet.github.io](http://ooflet.github.io/docs)
