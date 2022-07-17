@@ -1,2 +1,2 @@
 # Konsole Documentation
-### Syntax
+### We are moving to ![ooflet.github.io](http://ooflet.github.io/)
